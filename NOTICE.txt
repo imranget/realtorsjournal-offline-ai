@@ -1,0 +1,6 @@
+Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms
+
+This repository redistributes the unmodified quantized Gemma 3 1B-IT (.task) model bundle
+for offline on-device extraction in RealtorsJournal. Recipients and users are subject to
+the Gemma Terms of Use (https://ai.google.dev/gemma/terms) and the Gemma Prohibited Use
+Policy (https://ai.google.dev/gemma/prohibited_use_policy).
